@@ -77,3 +77,4 @@ The first three rules are alert rules. The fourth is a `drop` rule intended only
 
 ## Project status
 This repository is a starter workflow. Add your own screenshots, logs, packet captures, actual network values, and findings as you complete the practical work.
+# Network-IDS-IPS-Suricata-Project
