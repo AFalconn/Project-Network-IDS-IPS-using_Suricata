@@ -33,10 +33,11 @@ Network-IDS-IPS-Project/
 │   └── project-report-template.md
 ├── evidence/
 │   ├── screenshots/
-│   ├── alert-logs/
-│   └── packet-captures/
-└── results/
-    └── findings-template.md
+
+│├──logs
+│─ Pcaps
+└── results
+── rules
 ```
 
 ## Getting started
@@ -76,5 +77,5 @@ The first three rules are alert rules. The fourth is a `drop` rule intended only
 - Do not claim that detection or blocking succeeded unless your logs and test evidence confirm it.
 
 ## Project status
-This repository is a starter workflow. Add your own screenshots, logs, packet captures, actual network values, and findings as you complete the practical work.
+This repository has logs, packet captures, actual network values, and findings completed during the practical work.
 # Network-IDS-IPS-Suricata-Project
